@@ -1,1 +1,1 @@
-Welcome to the Tech-Journal wiki!
+Here are my Tech-Journals
