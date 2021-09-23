@@ -29,8 +29,7 @@ A swap file is a chunk of storage space that applications can use like RAM. Gene
 <br>
 **Monitoring Memory Usage In Windows**
 <br>
-**PIN**
-
+Im not going to write a whole lot here because I already use task managers performance tab a decent bit, but some of the descriptions are a little helpful still. Task manager shows Memory that is, In use, Available, committed(how much memory the OS decides it needs), cached(memory that includes data that needs to be written to disk before being available), Paged Pool(Memory set aside for operating system functions that can be written to the hard drive), non-paged pool(Memory set aside for operating system functions that can not be written to the hard drive), speed, slots used, Form factor(SODIMM or DIMM) and hardware reserved(memory reserved for drivers and other hardware that OS cannot touch) 
 
 ***
 --- David Morgan---
