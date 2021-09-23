@@ -30,6 +30,27 @@ A swap file is a chunk of storage space that applications can use like RAM. Gene
 **Monitoring Memory Usage In Windows**
 <br>
 Im not going to write a whole lot here because I already use task managers performance tab a decent bit, but some of the descriptions are a little helpful still. Task manager shows Memory that is, In use, Available, committed(how much memory the OS decides it needs), cached(memory that includes data that needs to be written to disk before being available), Paged Pool(Memory set aside for operating system functions that can be written to the hard drive), non-paged pool(Memory set aside for operating system functions that can not be written to the hard drive), speed, slots used, Form factor(SODIMM or DIMM) and hardware reserved(memory reserved for drivers and other hardware that OS cannot touch) 
+<br>
+<br>
+**Flash Memory**
+<br>
+Flash memory is typically found in portable storage options, like SD cards, Flash Drives, Micro SD, etc. It is non-volatile, and solid state. I'm not writing any more because the rest is common knowledge. 
+<br>
+<br>
+**Guided Questions**
+<br>
+<br>
+**Based on the number of applications you typically run and the amount of physical RAM on your system, do you think your personal computer should use a larger or smaller page file?**
+<br>
+<br>
+I personally don't feel the need to change the page file, but I may reduce it at some point in the future, My system has 32gb of ram running at 3200 and I could go to 64gb in the future if I want. So I don't really feel the need to have an excessively large page file. I also don't use my computer for much else besides games, schoolwork and web browsing so 32 gb will be plenary fine unless my use cases change in the future. 
+<br>
+<br>
+**Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision? (We'll be discussing drives like this in more detail in a couple of weeks!)**
+<br>
+<br>
+I use flash memory a decent bit, I have a 128gb flash drive I have been using for a long time that has served me well moving things between my PC and my laptop, however I also know that there is no way that flash memory will replace spinning hard drives just yet, the only reason is that flash is slow, like really slow, much slower than (modern) hard drives, however, that being said, I do think that Hard drives are close to being completely replaced by SSD's in the near future in peoples Personal computers. They will definitely still have a place in server setups, but with SSD's getting larger and cheaper, its only a matter of time. I'm sure that flash will one day overtake spinning hard drives too, but not just yet. 
+<br>
 
 ***
 --- David Morgan---
