@@ -18,8 +18,29 @@ Storage devices are designed to store data, People who travel frequently use clo
 <br>
 **Hard Drive Overview**
 <br>
-Hard drives are popular ways of storing data, Mostly connected via sata, the textbook says firewire and esata too, but uh, no. They are usually mounted inside of computers, but they can also be used externally with an enclosure, or sata to usb adapter. Inside of hard drives are platters 
-
+Hard drives are popular ways of storing data, Mostly connected via sata, the textbook says firewire and esata too, but uh, no. They are usually mounted inside of computers, but they can also be used externally with an enclosure, or sata to usb adapter. Inside of hard drives are platters they hold data on both sides and the read and write heads dont actually touch the platter. Tracks and sectors have already been covered. 
+<br>
+**SSD Overview**
+<br>
+SSD's are storage devices that use DRAM or nonvolatile flash memory to store information without any moving parts. The main drawback of SSD's are the cost, they are much less cost efficient than hard drives per GB, but they make up for that in raw speed. 
+<br>
+**Hard Drive Interfaces Overview**
+<br>
+Hard drives need rules on how to operate, they specify how many heads drives have, what commands it responds to, etc. There are multiple hard drive interfaces, IDE, ATA and EIDE. In cases of serial vs parallel, serial is typically faster for drives. 
+<br>
+**Hard Drive Preparation Overview**
+<br>
+Clusters are the smallest amount of space reserved for files, and are made up of sectors.
+<br>
+Tracks are divided into sectors, sectors are 512 bytes
+<br>
+A cylinder is the top and bottom of a platter of a hard drive. 
+<br>
+<br>
+**Fault Tolerance**
+<br>
+Fault Tolerance involves drive arrays to reduce the possibility of drive failures and data loss, these arrays are called RAID. There are different levels of raid, 0, 1 and 5, 0 technically does not work to prevent data loss but just uses multiple drives to improve system performance. Raid 1 is disc mirroring, it mirrors one disc to the other to prevent data loss, however you suffer some when writing data because it needs to be written to 2 drives. Then there is RAID 5, where both techniques are used to improve performance, and improve fault tolerance. 
+<br>
 
 ***
 --- David Morgan---
