@@ -16,7 +16,11 @@ The Microsoft Management Console holds tools that are used to maintain and manag
 <br>
 **Managing Services And Applications**
 <br>
-Services and applications have lots of information in them, but they depend on the computer that they are loaded on. 
+Services and applications have lots of information in them, but they depend on the computer that they are loaded on. You can see lots of info about services here, such as pausing them, restarting them, and what caused them to crash or fail when this happens. 
+<br>
+**Overview of the Windows Boot Process**
+<br>
+Windows can be booted from a variety of options, 
 
 
 ***
