@@ -1,0 +1,1 @@
+This is definitely a completed journal entry 
